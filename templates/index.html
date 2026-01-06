@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NutriSense Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- Chat Button -->
+<div id="chat-toggle">💬</div>
+
+<!-- Chat Window -->
+<div id="chat-container">
+    <div id="chat-header">
+        <span>NutriSense</span>
+        <button id="close-chat">✕</button>
+    </div>
+
+    <div id="chat-body">
+        <div class="bot-message">
+            👋 Welcome! I can help you understand food, nutrition, and healthy eating habits.
+        </div>
+    </div>
+
+    <!-- Quick Buttons -->
+    <div id="quick-buttons">
+        <button onclick="sendQuick('protein')">Protein</button>
+        <button onclick="sendQuick('bmi')">BMI</button>
+        <button onclick="sendQuick('breakfast')">Breakfast</button>
+        <button onclick="sendQuick('water')">Water</button>
+        <button onclick="sendQuick('diet')">Diet</button>
+    </div>
+
+    <div id="chat-input">
+        <input type="text" id="user-input" placeholder="Type a message..." />
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
